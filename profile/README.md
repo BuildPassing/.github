@@ -11,6 +11,10 @@ We build with AI and prove it works. Every change is tested and reviewed before 
 - Web platforms and mobile apps, from design through store release.
 - APIs and integrations, including Odoo.
 
+**The checks every project runs**
+
+[ci](https://github.com/BuildPassing/ci) holds the checks every Build Passing project runs on every push: a secret scan over the whole history, a scan of the browser bundle for server-side keys, a guard so nothing deploys without passing CI, and a preflight of each Supabase backend's row level security and webhooks.
+
 **Our own products**
 
 - [Rickey](https://apps.apple.com/app/id6810076356) and [Two Milks](https://apps.apple.com/app/id6812972097), on the App Store.
